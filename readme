@@ -1,0 +1,4 @@
+python p1.py --mode encrypt --key 21 --text 'практична робота готова'
+
+python p1.py --mode decrypt --key 21 --text 'єжсвиюлдс жетеис феиеус'
+
